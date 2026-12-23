@@ -1,0 +1,21 @@
+title: Tami's WoW Addons
+description: Small World of Warcraft addons for WoW Forever, made by Tami. News, releases and notes from development.
+author: Tami
+url: https://tami68.github.io
+baseurl: ""
+lang: en
+timezone: Europe/Prague
+permalink: /blog/:year/:month/:slug/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+collections:
+  addons:
+    output: true
+    permalink: /addons/:name/
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "", type: addons }
+    values: { layout: addon }
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
