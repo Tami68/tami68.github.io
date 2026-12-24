@@ -1,6 +1,15 @@
 # tami68.github.io
 
-Stránka s mými WoW addony a blogem. Běží na GitHub Pages (Jekyll), adresa https://tami68.github.io.
+Stránka s mými WoW addony a blogem, anglicky a česky. Běží na GitHub Pages (Jekyll), adresa https://tami68.github.io (česky /cs/).
+
+## Dva jazyky
+
+| | Anglicky | Česky |
+|---|---|---|
+| Články | `_posts/` | `cs/_posts/` |
+| Addony | `_addons/` | `_addons/cs/` |
+
+Překladům dej stejné `ref:` (třeba `ref: ganklog-release`), přepínač jazyka pak vede přímo na druhou verzi. Bez překladu vede na hlavní stránku druhého jazyka.
 
 ## Nový článek do blogu
 
@@ -9,6 +18,7 @@ Přidej soubor do `_posts/` s názvem `RRRR-MM-DD-nazev.md`, třeba `_posts/2027
 ```markdown
 ---
 title: GankLog 1.0 is out
+ref: ganklog-release
 addons: [ganklog]
 ---
 Text článku v Markdownu. První odstavec se ukáže jako úryvek na hlavní stránce.
@@ -18,7 +28,7 @@ Text článku v Markdownu. První odstavec se ukáže jako úryvek na hlavní st
 
 ## Addon vydán / nová verze
 
-V `_addons/<addon>.md` uprav nahoře:
+V `_addons/<addon>.md` i `_addons/cs/<addon>.md` uprav nahoře:
 
 ```yaml
 status: released          # wip = V přípravě
@@ -28,6 +38,6 @@ curseforge: https://www.curseforge.com/projects/<ID>
 
 ## Nový addon
 
-Zkopíruj `_addons/pokec.md`, změň `title`, `slug`, `order`, texty a obrázky (logo a banner do `assets/img/`).
+Zkopíruj `_addons/pokec.md` a `_addons/cs/pokec.md`, změň `title`, `slug`, `ref`, `order`, texty a obrázky (logo a banner do `assets/img/`).
 
 Po pushi GitHub stránku sám přestaví do minuty.

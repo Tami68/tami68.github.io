@@ -1,6 +1,7 @@
 ---
 title: Pokec
 slug: pokec
+ref: pokec
 order: 1
 status: released
 version: 1.25.1

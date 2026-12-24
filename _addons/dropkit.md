@@ -1,6 +1,7 @@
 ---
 title: DropKit
 slug: dropkit
+ref: dropkit
 order: 3
 status: wip
 tagline: Know what drops, where to farm it and what it is good for – drops, skinning, vendors and recipes in your tooltips.

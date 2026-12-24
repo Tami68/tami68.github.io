@@ -1,0 +1,35 @@
+{% assign t = site.data.i18n[page.lang] %}
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">World of Warcraft · Forever</p>
+    <h1>{{ page.headline }}</h1>
+    <p class="lead">{{ page.lead }}</p>
+  </div>
+</section>
+<section id="addons" class="wrap">
+  <h2 class="section-title">{{ t.addons_title }}</h2>
+  <div class="cards">
+    {% assign addons = site.addons | where: "lang", page.lang | sort: "order" %}
+    {% for a in addons %}
+    <a class="card" href="{{ a.url | relative_url }}">
+      <div class="card-banner" style="background-image:url('{{ a.banner | relative_url }}')"></div>
+      <div class="card-body">
+        <img class="addon-logo" src="{{ a.logo | relative_url }}" alt="">
+        {% include status.html addon=a lang=page.lang %}
+        <h3>{{ a.title }}</h3>
+        <p>{{ a.tagline }}</p>
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+<section class="wrap">
+  <h2 class="section-title">{{ t.latest }}</h2>
+  {% assign posts = site.posts | where: "lang", page.lang %}
+  <ul class="post-list">
+    {% for p in posts limit:5 %}
+    <li><time>{{ p.date | date: t.date }}</time> <a href="{{ p.url | relative_url }}">{{ p.title }}</a><span class="excerpt">{{ p.excerpt | strip_html | truncate: 140 }}</span></li>
+    {% endfor %}
+  </ul>
+  <p><a href="{{ t.blog | relative_url }}">{{ t.all_posts }}</a></p>
+</section>

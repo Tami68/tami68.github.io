@@ -1,0 +1,38 @@
+en:
+  home: /
+  blog: /blog/
+  nav_addons: Addons
+  nav_blog: Blog
+  released: Released
+  wip: In the works
+  download: Download on CurseForge
+  soon: Coming soon
+  news_about: News about
+  latest: Latest from the blog
+  all_posts: All posts →
+  back: ← All posts
+  addons_title: Addons
+  footer: Made by Tami for WoW Forever. Fan-made addons, not affiliated with Blizzard Entertainment.
+  date: "%-d %b %Y"
+  date_long: "%-d %B %Y"
+  other: cs
+  other_label: Česky
+cs:
+  home: /cs/
+  blog: /cs/blog/
+  nav_addons: Addony
+  nav_blog: Blog
+  released: Vydáno
+  wip: V přípravě
+  download: Stáhnout z CurseForge
+  soon: Brzy
+  news_about: Novinky o addonu
+  latest: Nejnovější z blogu
+  all_posts: Všechny články →
+  back: ← Všechny články
+  addons_title: Addony
+  footer: Addony pro WoW Forever od Tami. Fanouškovský projekt, nijak nespojený s Blizzard Entertainment.
+  date: "%-d. %-m. %Y"
+  date_long: "%-d. %-m. %Y"
+  other: en
+  other_label: English

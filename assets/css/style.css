@@ -102,3 +102,7 @@ nav a:hover { color: var(--gold); }
   .addon-logo-lg { width: 88px; height: 88px; }
   .post-list time { display: block; }
 }
+
+/* language switch */
+nav a.lang { border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; font-size: 14px; }
+nav a.lang:hover { border-color: var(--gold); }

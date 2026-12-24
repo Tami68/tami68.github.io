@@ -1,9 +1,10 @@
 ---
 layout: default
 ---
+{% assign t = site.data.i18n[page.lang] %}
 <article class="wrap prose post">
-  <p class="meta"><time>{{ page.date | date: "%-d %B %Y" }}</time>{% for a in page.addons %} · <a href="{{ '/addons/' | append: a | append: '/' | relative_url }}">{{ a | capitalize }}</a>{% endfor %}</p>
+  <p class="meta"><time>{{ page.date | date: t.date_long }}</time>{% for a in page.addons %} · <a href="{% if page.lang == 'cs' %}{{ '/cs/addons/' | append: a | append: '/' | relative_url }}{% else %}{{ '/addons/' | append: a | append: '/' | relative_url }}{% endif %}">{{ a | capitalize }}</a>{% endfor %}</p>
   <h1>{{ page.title }}</h1>
   {{ content }}
-  <p class="back"><a href="{{ '/blog/' | relative_url }}">← All posts</a></p>
+  <p class="back"><a href="{{ t.blog | relative_url }}">{{ t.back }}</a></p>
 </article>

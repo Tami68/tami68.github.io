@@ -1,0 +1,10 @@
+{% assign t = site.data.i18n[page.lang] %}
+<section class="wrap prose">
+  <h1>{{ page.title }}</h1>
+  {% assign posts = site.posts | where: "lang", page.lang %}
+  <ul class="post-list">
+    {% for p in posts %}
+    <li><time>{{ p.date | date: t.date }}</time> <a href="{{ p.url | relative_url }}">{{ p.title }}</a><span class="excerpt">{{ p.excerpt | strip_html | truncate: 160 }}</span></li>
+    {% endfor %}
+  </ul>
+</section>

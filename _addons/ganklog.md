@@ -1,6 +1,7 @@
 ---
 title: GankLog
 slug: ganklog
+ref: ganklog
 order: 2
 status: wip
 tagline: Never forget who ganked you. Remembers enemy players who attack or kill you, keeps a revenge list and warns about enemy territory.

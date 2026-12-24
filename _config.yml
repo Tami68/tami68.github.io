@@ -14,8 +14,16 @@ collections:
     output: true
     permalink: /addons/:name/
 defaults:
+  - scope: { path: "" }
+    values: { lang: en }
   - scope: { path: "", type: posts }
-    values: { layout: post }
+    values: { layout: post, lang: en }
   - scope: { path: "", type: addons }
-    values: { layout: addon }
+    values: { layout: addon, lang: en }
+  - scope: { path: "cs" }
+    values: { lang: cs }
+  - scope: { path: "cs", type: posts }
+    values: { layout: post, lang: cs, permalink: "/cs/blog/:year/:month/:slug/" }
+  - scope: { path: "_addons/cs", type: addons }
+    values: { layout: addon, lang: cs, permalink: "/cs/addons/:name/" }
 exclude: [README.md, Gemfile, Gemfile.lock, vendor]

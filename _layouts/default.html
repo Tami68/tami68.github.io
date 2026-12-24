@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang }}">
+{% assign t = site.data.i18n[page.lang] %}
+<html lang="{{ page.lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,17 +13,18 @@
 <body>
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="{{ '/' | relative_url }}">Tami's <span>WoW Addons</span></a>
+      <a class="brand" href="{{ t.home | relative_url }}">Tami's <span>WoW Addons</span></a>
       <nav>
-        <a href="{{ '/#addons' | relative_url }}">Addons</a>
-        <a href="{{ '/blog/' | relative_url }}">Blog</a>
+        <a href="{{ t.home | append: '#addons' | relative_url }}">{{ t.nav_addons }}</a>
+        <a href="{{ t.blog | relative_url }}">{{ t.nav_blog }}</a>
+        {% include lang-switch.html %}
       </nav>
     </div>
   </header>
   <main>{{ content }}</main>
   <footer class="site-footer">
     <div class="wrap">
-      <p>Made by Tami for WoW Forever. Fan-made addons, not affiliated with Blizzard Entertainment.</p>
+      <p>{{ t.footer }}</p>
       <p><a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
     </div>
   </footer>

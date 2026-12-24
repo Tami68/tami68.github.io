@@ -1,24 +1,25 @@
 ---
 layout: default
 ---
+{% assign t = site.data.i18n[page.lang] %}
 <article class="addon-page">
   <div class="addon-hero" style="background-image:url('{{ page.banner | relative_url }}')">
     <div class="wrap addon-hero-inner">
       <img class="addon-logo-lg" src="{{ page.logo | relative_url }}" alt="">
       <div>
-        {% include status.html addon=page %}
+        {% include status.html addon=page lang=page.lang %}
         <h1>{{ page.title }}</h1>
         <p class="tagline">{{ page.tagline }}</p>
-        {% if page.curseforge %}<a class="btn" href="{{ page.curseforge }}">Download on CurseForge</a>{% else %}<span class="btn btn-off">Coming soon</span>{% endif %}
+        {% if page.curseforge %}<a class="btn" href="{{ page.curseforge }}">{{ t.download }}</a>{% else %}<span class="btn btn-off">{{ t.soon }}</span>{% endif %}
       </div>
     </div>
   </div>
   <div class="wrap prose">
     {{ content }}
-    {% assign related = site.posts | where_exp: "p", "p.addons contains page.slug" %}
+    {% assign related = site.posts | where: "lang", page.lang | where_exp: "p", "p.addons contains page.slug" %}
     {% if related.size > 0 %}
-    <h2>News about {{ page.title }}</h2>
-    <ul class="post-list">{% for p in related %}<li><time>{{ p.date | date: "%-d %b %Y" }}</time> <a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{% endfor %}</ul>
+    <h2>{{ t.news_about }} {{ page.title }}</h2>
+    <ul class="post-list">{% for p in related %}<li><time>{{ p.date | date: t.date }}</time> <a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{% endfor %}</ul>
     {% endif %}
   </div>
 </article>

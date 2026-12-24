@@ -1,1 +1,1 @@
-{% if include.addon.status == "released" %}<span class="badge badge-live">Released · v{{ include.addon.version }}</span>{% else %}<span class="badge badge-wip">In the works</span>{% endif %}
+{% assign t = site.data.i18n[include.lang] %}{% if include.addon.status == "released" %}<span class="badge badge-live">{{ t.released }} · v{{ include.addon.version }}</span>{% else %}<span class="badge badge-wip">{{ t.wip }}</span>{% endif %}
