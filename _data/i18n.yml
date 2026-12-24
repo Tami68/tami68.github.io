@@ -3,6 +3,8 @@ en:
   blog: /blog/
   nav_addons: Addons
   nav_blog: Blog
+  nav_about: About me
+  about: /about/
   released: Released
   wip: In the works
   download: Download on CurseForge
@@ -22,6 +24,8 @@ cs:
   blog: /cs/blog/
   nav_addons: Addony
   nav_blog: Blog
+  nav_about: O mně
+  about: /cs/about/
   released: Vydáno
   wip: V přípravě
   download: Stáhnout z CurseForge

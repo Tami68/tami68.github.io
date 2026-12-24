@@ -110,3 +110,4 @@ nav a.lang:hover { border-color: var(--gold); }
 /* changelog */
 .prose h3 { font-size: 21px; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
 .prose h3 small { font-family: var(--sans); font-size: 14px; color: var(--muted); font-weight: 400; margin-left: 8px; }
+.page-title { margin-top: 48px; }
