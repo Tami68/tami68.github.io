@@ -9,6 +9,7 @@ tagline: Whispers as real conversations – a conversation list, full history an
 logo: /assets/img/pokec-logo.png
 banner: /assets/img/pokec-banner.jpg
 curseforge: https://www.curseforge.com/projects/1883150
+github_download: https://github.com/Tami68/Pokec-download
 ---
 **Pokec turns your whispers into a modern messenger.**
 

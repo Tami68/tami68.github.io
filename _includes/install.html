@@ -1,0 +1,46 @@
+{% assign a = include.addon %}{% assign repo = a.github_download %}{% assign n = a.title %}
+{% if include.lang == "cs" %}
+<h2 id="install">Stažení bez CurseForge</h2>
+<h3>Instalátor – Windows, macOS, Linux</h3>
+<p>Jeden soubor pro všechny systémy: sám najde složku World of Warcraft, stáhne nejnovější {{ n }} a nainstaluje ho. Stejně se spouští i pro aktualizaci, nastavení a konverzace zůstanou.</p>
+<ul>
+  <li><strong>Windows:</strong> <a href="{{ repo }}/releases/latest/download/install-pokec.cmd">stáhni install-pokec.cmd</a> a dvakrát na něj klikni. Když Windows napíše „Systém Windows ochránil váš počítač“, klikni na <strong>Další informace → Přesto spustit</strong>.</li>
+  <li><strong>macOS / Linux:</strong> otevři Terminál a vlož:</li>
+</ul>
+<pre><code>curl -fsSL https://raw.githubusercontent.com/Tami68/Pokec-download/main/install-pokec.cmd | bash</code></pre>
+<p>Když instalátor hru nenajde, zeptá se na složku: vlož ji (nebo ji přetáhni do okna), případně zmáčkni Enter a vyber ji.</p>
+<h3>Ručně ze zipu</h3>
+<ol>
+  <li><a href="{{ repo }}/releases/latest">Stáhni zip</a> (<code>{{ n }}-x.y.z.zip</code>).</li>
+  <li>Rozbal ho a složku <strong>{{ n }}</strong> přesuň do <code>Interface/AddOns</code> ve složce <code>_forever_</code>:
+    <ul>
+      <li>Windows: <code>C:\Program Files (x86)\World of Warcraft\_forever_\Interface\AddOns</code></li>
+      <li>macOS: <code>/Applications/World of Warcraft/_forever_/Interface/AddOns</code></li>
+      <li>Linux (Wine / Lutris): <code>&lt;wine prefix&gt;/drive_c/Program Files (x86)/World of Warcraft/_forever_/Interface/AddOns</code></li>
+    </ul>
+  </li>
+  <li>Restartuj hru a napiš <code>/pokec</code>.</li>
+</ol>
+{% else %}
+<h2 id="install">Download without CurseForge</h2>
+<h3>Installer – Windows, macOS, Linux</h3>
+<p>One file for all systems: it finds your World of Warcraft folder, downloads the newest {{ n }} and installs it. Run it again to update – your settings and conversations stay.</p>
+<ul>
+  <li><strong>Windows:</strong> <a href="{{ repo }}/releases/latest/download/install-pokec.cmd">download install-pokec.cmd</a> and double-click it. If Windows says <em>“Windows protected your PC”</em>, click <strong>More info → Run anyway</strong>.</li>
+  <li><strong>macOS / Linux:</strong> open Terminal and paste:</li>
+</ul>
+<pre><code>curl -fsSL https://raw.githubusercontent.com/Tami68/Pokec-download/main/install-pokec.cmd | bash</code></pre>
+<p>If the installer cannot find the game, it asks for the folder: paste it (or drag it into the window), or press Enter and pick it.</p>
+<h3>Manually from the zip</h3>
+<ol>
+  <li><a href="{{ repo }}/releases/latest">Download the zip</a> (<code>{{ n }}-x.y.z.zip</code>).</li>
+  <li>Unzip it and move the <strong>{{ n }}</strong> folder into <code>Interface/AddOns</code> inside the <code>_forever_</code> folder:
+    <ul>
+      <li>Windows: <code>C:\Program Files (x86)\World of Warcraft\_forever_\Interface\AddOns</code></li>
+      <li>macOS: <code>/Applications/World of Warcraft/_forever_/Interface/AddOns</code></li>
+      <li>Linux (Wine / Lutris): <code>&lt;wine prefix&gt;/drive_c/Program Files (x86)/World of Warcraft/_forever_/Interface/AddOns</code></li>
+    </ul>
+  </li>
+  <li>Restart the game and type <code>/pokec</code>.</li>
+</ol>
+{% endif %}

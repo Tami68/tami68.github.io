@@ -34,6 +34,7 @@ V `_addons/<addon>.md` i `_addons/cs/<addon>.md` uprav nahoře:
 status: released          # wip = V přípravě
 version: 1.0.0
 curseforge: https://www.curseforge.com/projects/<ID>
+github_download: https://github.com/Tami68/<Addon>-download   # nepovinné: tlačítko „Stáhnout zip / instalátor“ + návod (_includes/install.html)
 ```
 
 ## Nový addon

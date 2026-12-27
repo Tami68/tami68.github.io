@@ -9,6 +9,7 @@ tagline: Šeptání jako opravdové konverzace – seznam konverzací, celá his
 logo: /assets/img/pokec-logo.png
 banner: /assets/img/pokec-banner.jpg
 curseforge: https://www.curseforge.com/projects/1883150
+github_download: https://github.com/Tami68/Pokec-download
 ---
 **Pokec udělá z šeptání moderní messenger.**
 
