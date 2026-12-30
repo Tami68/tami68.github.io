@@ -4,14 +4,14 @@ slug: pokec
 ref: pokec
 order: 1
 status: released
-version: 1.25.1
+version: 1.25.7
 tagline: Šeptání jako opravdové konverzace – seznam konverzací, celá historie a náhledy zpráv, jako záložka v chatu nebo plovoucí okno.
 logo: /assets/img/pokec-logo.png
 banner: /assets/img/pokec-banner.jpg
 curseforge: https://www.curseforge.com/projects/1883150
 github_download: https://github.com/Tami68/Pokec-download
 ---
-**Pokec udělá z šeptání moderní messenger.**
+**Pokec udělá z šeptání moderní messenger.** Anglicky a na CurseForge se jmenuje **WhisperPal (Pokec)**.
 
 Každý, s kým si šeptáš, má svou konverzaci s celou historií, která zůstává uložená i po odhlášení. V jednom seznamu vidíš nepřečtené zprávy, stav online a barvy povolání a můžeš hned odpovědět.
 
@@ -27,19 +27,22 @@ Každý, s kým si šeptáš, má svou konverzaci s celou historií, která zůs
 - Šeptání přes Battle.net, přátelé, členové guildy a skupiny.
 - Předměty z tašek a questy pošleš jako klikací odkazy, stejně jako v běžném chatu.
 - Zprávy, které schoval herní filtr sprostých slov, zobrazíš kliknutím na „Show Message“.
-- Pravým kliknutím konverzaci připneš, ztlumíš, skryješ nebo smažeš.
+- Pravým kliknutím na konverzaci pozveš hráče do party, přidáš si ho do přátel, nebo chat připneš, ztlumíš, skryješ či smažeš.
+- Hlavička ukazuje level, povolání a poslední známou zónu a jestli druhý hráč používá Pokec taky.
 - Zvuk zprávy si vybereš z krátkých pípnutí a cvaknutí.
 - Tři vzhledy: Classic Blizzard, Simple modern a Messenger.
 - Nastavení v Options > AddOns, u každé volby nápověda po najetí myší.
 - Rozhraní v angličtině a češtině.
 
 ## Příkazy
-- /pokec – otevře nebo zavře Pokec
-- /pokec jméno – otevře konverzaci s hráčem
-- /pokec config – nastavení
-- /pokec minimap – ukáže nebo skryje tlačítko u minimapy
-- /pokec about – o addonu, zpětná vazba a podpora
-- /pokec help – všechny příkazy
+Místo `/pokec` můžeš psát i `/wp` nebo `/whisperpal`.
+
+- `/pokec` – otevře nebo zavře Pokec
+- `/pokec jméno` – otevře konverzaci s hráčem
+- `/pokec config` – nastavení
+- `/pokec minimap` – ukáže nebo skryje tlačítko u minimapy
+- `/pokec about` – o addonu, zpětná vazba a podpora
+- `/pokec help` – všechny příkazy
 
 Pokec má potřebné knihovny v sobě (LibStub, CallbackHandler, LibDataBroker, LibDBIcon, LibSharedMedia). Nic dalšího instalovat nemusíš.
 
@@ -49,6 +52,66 @@ Našla jsi chybu nebo máš nápad? Napiš komentář na CurseForge nebo e-mail 
 **Líbí se ti moje práce?** [Kup mi Ko-fi](https://ko-fi.com/X8U72CHIDE). Moc děkuju!
 
 ## Changelog
+
+### 1.25.7 <small>30. 12. 2026</small>
+**Vylepšeno**
+
+- **Nový anglický název: WhisperPal.** Česky zůstává Pokec. Vedle `/pokec` fungují i `/wp` a `/whisperpal`, konverzace a nastavení zůstávají.
+
+**Opraveno**
+
+- **Jména ze dvou slov:** hráč zapsaný s pomlčkou („Anna-Bell“) už nedostane druhou, prázdnou konverzaci s falešným upozorněním, že zpráva možná nedošla. Existující dvojice se spojí.
+
+### 1.25.6 <small>29. 12. 2026</small>
+**Vylepšeno**
+
+- **Kdo má Pokec:** hlavička konverzace ukazuje, jestli druhý hráč používá Pokec (vypneš v nastavení).
+- **Hlavička:** level, povolání, poslední známá zóna a offline. Battle.net přátelé pod jménem postavy, i se stavem AFK, zaneprázdněn nebo „v aplikaci Battle.net“.
+- **Pravý klik na konverzaci:** Pozvat do party a Přidat jako WoW přítele.
+- **Nastavení:** zeslabení při pohybu se teď nastavuje jako průhlednost okna (tvoje hodnota zůstává).
+- **Texty:** „Smazat historii“ je teď „Smazat chat“, srozumitelnější angličtina.
+
+**Opraveno**
+
+- **Nepotvrzené zprávy:** zpráva, kterou hra nepotvrdila, už nezmizí beze slova. Když se Battle.net přítel právě odhlásil, počkají na něj všechny zprávy.
+- **Jména:** jiná velká písmena nebo diakritika už nezaloží druhou konverzaci, jména ze dvou slov jdou najít a napsat jim.
+- **Nabídka u jména a /who:** nabídka u jména v chatu už po zavření nic neblokuje v boji a tvoje vlastní /who Pokec nechává být.
+- **Menší zátěž:** seznam přátel a guildy se čte jen jednou místo několikrát.
+
+### 1.25.5 <small>29. 12. 2026</small>
+**Opraveno**
+
+- **Zvuk upozornění:** když zvuk šeptání přehraje jiný addon (třeba ElvUI), Pokec už ho nepřehrává, a naopak. Když vybraný zvuk nejde přehrát, zkusí Pokec vestavěný zvuk šeptání.
+- **Bublina:** kliknutí otevře konverzaci s nejstarší nepřečtenou zprávou, stejně jako tlačítko u minimapy. Seznam se posune na otevřenou konverzaci.
+
+### 1.25.4 <small>29. 12. 2026</small>
+**Vylepšeno**
+
+- **Jména v chatu:** levý klik na jméno hráče otevře malou nabídku: šeptat, zaměřit (mimo boj), pozvat do skupiny.
+- **Tlačítko u minimapy:** když máš nepřečtené zprávy, otevře konverzaci s nejstarší z nich.
+- **AFK:** oranžová tečka u přátel a členů guildy, kteří jsou pryč. Jejich AFK odpověď se ukáže jen jednou a krátce.
+- **Záložka v chatu:** obálka a celý název se vždy vejdou, obálka ukazuje počet nepřečtených zpráv.
+- **Dlouhá jména** v seznamu konverzací zůstanou celá i v úzkém okně (čas se posune dolů, menší písmo nebo dva řádky).
+- **Náhledy zpráv:** když máš Pokec jako záložku, přesuneš je kamkoli (nastavení → Přesunout, pravý klik = zpět nad chat).
+- **Nastavení:** verze v patičce. „Opustit řádek po odeslání“ je ve výchozím stavu zapnuté. Nepoužívaný řádek chatu je vždy skrytý (volba zmizela).
+- **Vzhled Messenger:** tenčí patička pod seznamem konverzací.
+
+**Opraveno**
+
+- Smazaná konverzace se už po dalším Enteru znovu neotevře.
+- V chatu se už neukazuje řádek „1 Player Total“.
+- U počtu nepřečtených zpráv už není bílá tečka.
+
+### 1.25.3 <small>26. 12. 2026</small>
+**Opraveno**
+
+- **Odkazy:** několik odkazů na předměty vložených za sebou se zase odešle, dlouhá zpráva se dělí jen mezi nimi.
+- **Skrytý chat:** žádné chyby, když hra před addony chat schová (některé souboje s bossy). Šeptání, které Pokec nemůže přečíst, zůstane v hlavním chatu.
+
+### 1.25.2 <small>26. 12. 2026</small>
+**Opraveno**
+
+- **Konverzace podle postavy:** šeptání s hráči, kteří nejsou tvoji přátelé, se zase ukazuje jen u postavy, která ho měla. Konverzace s WoW a Battle.net přáteli zůstávají společné pro všechny postavy. Dosavadní se rozdělí podle postavy, která odpovídala.
 
 ### 1.25.1 <small>23. 12. 2026</small>
 **Vylepšeno**

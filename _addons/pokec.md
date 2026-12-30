@@ -1,47 +1,50 @@
 ---
-title: Pokec
+title: WhisperPal (Pokec)
 slug: pokec
 ref: pokec
 order: 1
 status: released
-version: 1.25.1
-tagline: Whispers as real conversations – a conversation list, full history and message previews, as a chat tab or a floating window.
+version: 1.25.7
+tagline: Whisper messenger – private and Battle.net whispers as real conversations with full history and message previews.
 logo: /assets/img/pokec-logo.png
 banner: /assets/img/pokec-banner.jpg
 curseforge: https://www.curseforge.com/projects/1883150
 github_download: https://github.com/Tami68/Pokec-download
 ---
-**Pokec turns your whispers into a modern messenger.**
+**WhisperPal turns your whispers into a modern messenger.** In Czech it is called Pokec.
 
 Every person you whisper gets their own conversation with a full history that is kept between sessions. You see unread badges, online status and class colors in one list, and you can answer right away.
 
 ## Features
 - A conversation list with unread badges, online status and class colors. The online dot goes out when a friend logs off.
 - Full history for every conversation, kept between sessions.
-- Use Pokec as a tab in your chat (next to General) or as a floating window you can move anywhere.
+- Use WhisperPal as a tab in your chat (next to General) or as a floating window you can move anywhere.
 - Shrink the window into a small bubble with an envelope icon and drag it wherever you like.
-- Message previews: a new message shows a short preview next to the bubble. The window does not pop up and interrupt you. When Pokec is closed, the preview appears next to the minimap button.
+- Message previews: a new message shows a short preview next to the bubble. The window does not pop up and interrupt you. When WhisperPal is closed, the preview appears next to the minimap button.
 - Click the preview to open that conversation and answer.
-- Pokec opens in the conversation you used last.
-- Whisper from the player menu, or reply the way you always do, and the conversation opens in Pokec.
+- WhisperPal opens in the conversation you used last.
+- Whisper from the player menu, or reply the way you always do, and the conversation opens in WhisperPal.
 - Battle.net whispers, friends, guild members and group members.
 - Link items from your bags or quests the usual way to send them as clickable links.
 - Messages that the game's profanity filter hid can be shown with a click on "Show Message".
-- Right-click a conversation to pin, mute, hide or delete it.
+- Right-click a conversation to invite the player to your party, add them as a friend, or pin, mute, hide or delete the chat.
+- The header shows level, class and last known zone, and whether the other player uses WhisperPal too.
 - Choose the message sound from short beeps and clicks.
 - Three looks: Classic Blizzard, Simple modern or Messenger.
 - Settings in Options > AddOns, with help on hover for every option.
 - English and Czech interface.
 
 ## Commands
-- /pokec - open or close Pokec
-- /pokec name - open a conversation with a player
-- /pokec config - settings
-- /pokec minimap - show or hide the minimap button
-- /pokec about - about, feedback and support
-- /pokec help - all commands
+Use `/wp`, `/whisperpal` or `/pokec`, all work the same.
 
-Pokec has its own libraries built in (LibStub, CallbackHandler, LibDataBroker, LibDBIcon, LibSharedMedia). There is nothing else to install.
+- `/wp` - open or close WhisperPal
+- `/wp name` - open a conversation with a player
+- `/wp config` - settings
+- `/wp minimap` - show or hide the minimap button
+- `/wp about` - about, feedback and support
+- `/wp help` - all commands
+
+WhisperPal has its own libraries built in (LibStub, CallbackHandler, LibDataBroker, LibDBIcon, LibSharedMedia). There is nothing else to install.
 
 ## Feedback
 Found a bug or have an idea? Write a comment here or an e-mail to addon.maker.feedback@gmail.com.
@@ -49,6 +52,66 @@ Found a bug or have an idea? Write a comment here or an e-mail to addon.maker.fe
 **Do you like my work?** [Buy me a Ko-fi](https://ko-fi.com/X8U72CHIDE). Thank you very much!
 
 ## Changelog
+
+### 1.25.7 <small>30 Dec 2026</small>
+**Improved**
+
+- **New English name: WhisperPal.** In Czech it stays Pokec. `/wp` and `/whisperpal` work next to `/pokec`; your conversations and settings are kept.
+
+**Fixed**
+
+- **Names of two words:** a player written with a hyphen ("Anna-Bell") no longer gets a second, empty conversation with a false "not confirmed" notice; existing pairs are joined.
+
+### 1.25.6 <small>29 Dec 2026</small>
+**Improved**
+
+- **Who has Pokec:** the conversation header shows whether the other player uses Pokec (switch in the settings).
+- **Header:** level, class, last known zone and offline; Battle.net friends by their character, with AFK, busy or "in the Battle.net app".
+- **Right-click on a conversation:** Invite to party and Add as WoW friend.
+- **Settings:** the fade while moving is now set as window transparency (your value is kept).
+- **Texts:** "Delete history" is now "Delete chat", clearer English.
+
+**Fixed**
+
+- **Unconfirmed messages:** a message the game never confirmed no longer vanishes without a word. Several Battle.net messages sent to a friend who just went offline all wait for them.
+- **Names:** other capitals or accents no longer start a second conversation; names of two words can be found and written to.
+- **Name menu and /who:** the menu on a name in the chat no longer blocks anything in combat after it is closed; your own /who is left alone.
+- **Lighter:** the friends and guild lists are read once instead of several times.
+
+### 1.25.5 <small>29 Dec 2026</small>
+**Fixed**
+
+- **Notification sound:** if another addon (e.g. ElvUI) plays the whisper sound, Pokec does not, and the other way round. If the picked sound cannot play, Pokec tries the built-in whisper sound.
+- **Bubble:** a click opens the conversation with the oldest unread message, as the minimap button does. The conversation list scrolls to the opened conversation.
+
+### 1.25.4 <small>29 Dec 2026</small>
+**Improved**
+
+- **Names in the chat:** a left click on a player's name opens a small menu: Whisper, Target (out of combat), Invite to group.
+- **Minimap button:** with unread messages it opens the conversation with the oldest unread one.
+- **AFK:** orange status dot for friends and guild members who are away. Their AFK reply shows once and short.
+- **Chat tab:** the envelope and the full name always fit, the envelope shows the number of unread messages.
+- **Long names** in the conversation list stay whole in a narrow window (the time moves down, a smaller font or two lines).
+- **Message previews:** with Pokec as a chat tab, move them anywhere (settings → Move, right-click = back above the chat).
+- **Settings:** version in the footer. "Leave the line after sending" is on by default. The unused chat input line is always hidden (setting removed).
+- **Messenger look:** thinner footer under the conversation list.
+
+**Fixed**
+
+- A deleted conversation no longer opens again on the next Enter.
+- No more "1 Player Total" line in the chat.
+- No white spot on the unread number.
+
+### 1.25.3 <small>26 Dec 2026</small>
+**Fixed**
+
+- **Links:** several item links put in one after another are sent again, a long message is split only between them.
+- **Hidden chat:** no more errors when the game hides chat from addons (some boss fights). A whisper Pokec cannot read stays in the main chat.
+
+### 1.25.2 <small>26 Dec 2026</small>
+**Fixed**
+
+- **Conversations per character:** whispers with players who are not your friends show only on the character that had them again. Conversations with WoW and Battle.net friends stay shared by all your characters. Existing ones are split by the character that answered.
 
 ### 1.25.1 <small>23 Dec 2026</small>
 **Improved**

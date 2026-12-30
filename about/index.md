@@ -9,7 +9,7 @@ Hi, I'm **Tami**. I play WoW Forever for the Horde: a Tauren druid who fights as
 
 Every one of my addons started with something that bothered me in the game.
 
-- **Pokec** – whispers in the chat get lost between everything else. I wanted real conversations, like in a messenger, with the whole history.
+- **WhisperPal (Pokec)** – whispers in the chat get lost between everything else. I wanted real conversations, like in a messenger, with the whole history.
 - **GankLog** – on a PvP server someone keeps killing you. I wanted to know who it was, when I meet them again, and to pay them back.
 - **DropKit** – as a leatherworker I was always looking up where to farm leather and what drops from what. Now it is right in the tooltip.
 
