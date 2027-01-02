@@ -4,33 +4,39 @@ slug: pokec
 ref: pokec
 order: 1
 status: released
-version: 1.25.7
+version: 1.26.0
 tagline: Šeptání jako opravdové konverzace – seznam konverzací, celá historie a náhledy zpráv, jako záložka v chatu nebo plovoucí okno.
 logo: /assets/img/pokec-logo.png
 banner: /assets/img/pokec-banner.jpg
 curseforge: https://www.curseforge.com/projects/1883150
 github_download: https://github.com/Tami68/Pokec-download
 ---
-**Pokec udělá z šeptání moderní messenger.** Anglicky a na CurseForge se jmenuje **WhisperPal (Pokec)**.
+**Pokec udělá z šeptání moderní messenger.** Anglicky a na CurseForge se jmenuje **WhisperPal**.
 
 Každý, s kým si šeptáš, má svou konverzaci s celou historií, která zůstává uložená i po odhlášení. V jednom seznamu vidíš nepřečtené zprávy, stav online a barvy povolání a můžeš hned odpovědět.
 
 ## Funkce
 - Seznam konverzací s počtem nepřečtených zpráv, stavem online a barvami povolání. Když se přítel odhlásí, tečka online zhasne.
-- Celá historie každé konverzace, uložená i po odhlášení.
+- Celá historie každé konverzace, uložená i po odhlášení: 30 dní, 90 dní nebo napořád.
+- Emoji a smajlíci se ukazují jako obrázky, v řádku pro psaní je malý výběr smajlíků.
 - Pokec můžeš mít jako záložku v chatu (vedle General) nebo jako plovoucí okno, které přesuneš kamkoli.
 - Okno zmenšíš do malé bubliny s obálkou a přetáhneš ji, kam chceš.
 - Náhledy zpráv: nová zpráva se ukáže jako krátký náhled vedle bubliny. Okno nevyskočí a nevyruší tě. Když je Pokec zavřený, náhled se ukáže vedle tlačítka u minimapy.
-- Kliknutím na náhled otevřeš konverzaci a odpovíš.
+- Kliknutím na náhled otevřeš konverzaci a odpovíš. Náhledy přetáhneš, kam chceš, a kolečkem myši změníš jejich velikost.
+- Bubliny s lootem: když máš otevřenou záložku Pokec, vidíš svůj loot jako malé bubliny s popisem předmětu a odkazem. Místo, velikost, kvalitu předmětů i počet si nastavíš.
+- Nepřečtené konverzace jsou v seznamu nahoře a konverzace se otevře na první nepřečtené zprávě.
 - Pokec se otevře v konverzaci, kterou jsi měla naposledy.
 - Šeptej z menu hráče nebo odpověz tak, jak jsi zvyklá, a konverzace se otevře v Pokecu.
 - Šeptání přes Battle.net, přátelé, členové guildy a skupiny.
+- **Skupinové chaty (beta):** soukromé chaty až pro 10 hráčů. Všichni ve skupině potřebují Pokec 1.26.0 nebo novější. Ještě je testujeme, takže se můžou měnit a mít chyby. Budu ráda za zpětnou vazbu.
 - Předměty z tašek a questy pošleš jako klikací odkazy, stejně jako v běžném chatu.
 - Zprávy, které schoval herní filtr sprostých slov, zobrazíš kliknutím na „Show Message“.
 - Pravým kliknutím na konverzaci pozveš hráče do party, přidáš si ho do přátel, nebo chat připneš, ztlumíš, skryješ či smažeš.
-- Hlavička ukazuje level, povolání a poslední známou zónu a jestli druhý hráč používá Pokec taky.
+- Hlavička ukazuje level, povolání a zónu, pokud jsou známé, a jestli druhý hráč používá Pokec taky.
 - Zvuk zprávy si vybereš z krátkých pípnutí a cvaknutí.
 - Tři vzhledy: Classic Blizzard, Simple modern a Messenger.
+- Zprávu nebo jméno hráče zkopíruješ přes pravé tlačítko myši.
+- Krátký průvodce pro nové hráče, kdykoli znovu přes `/pokec guide`.
 - Nastavení v Options > AddOns, u každé volby nápověda po najetí myší.
 - Rozhraní v angličtině a češtině.
 
@@ -40,11 +46,12 @@ Místo `/pokec` můžeš psát i `/wp` nebo `/whisperpal`.
 - `/pokec` – otevře nebo zavře Pokec
 - `/pokec jméno` – otevře konverzaci s hráčem
 - `/pokec config` – nastavení
+- `/pokec guide` – krátký průvodce
 - `/pokec minimap` – ukáže nebo skryje tlačítko u minimapy
 - `/pokec about` – o addonu, zpětná vazba a podpora
 - `/pokec help` – všechny příkazy
 
-Pokec má potřebné knihovny v sobě (LibStub, CallbackHandler, LibDataBroker, LibDBIcon, LibSharedMedia). Nic dalšího instalovat nemusíš.
+Pokec má potřebné knihovny v sobě (LibStub, CallbackHandler, LibDataBroker, LibDBIcon, LibSharedMedia, LibDeflate). Nic dalšího instalovat nemusíš.
 
 ## Zpětná vazba
 Našla jsi chybu nebo máš nápad? Napiš komentář na CurseForge nebo e-mail na addon.maker.feedback@gmail.com.
@@ -52,6 +59,37 @@ Našla jsi chybu nebo máš nápad? Napiš komentář na CurseForge nebo e-mail 
 **Líbí se ti moje práce?** [Kup mi Ko-fi](https://ko-fi.com/X8U72CHIDE). Moc děkuju!
 
 ## Changelog
+
+### 1.26.0 <small>2. 1. 2027</small>
+**Po aktualizaci hru úplně vypni a znovu zapni** (`/reload` nestačí, přibyly nové soubory).
+
+Konverzace zůstanou a při prvním odhlášení se převedou na nový způsob ukládání. Starší verze addonu převedenou historii nepřečtou.
+
+**Nové**
+
+- **Skupinové chaty (beta):** soukromé chaty až pro 10 hráčů, každý má svou barvu textu. Všichni ve skupině potřebují verzi 1.26.0 nebo novější. Ještě je testujeme, budu ráda za zpětnou vazbu.
+- **Krátký průvodce** pro nové hráče, kdykoli znovu přes `/pokec guide`, a **nastavení rozdělené do záložek**.
+- **Bubliny s lootem:** vidíš svůj loot, i když máš otevřenou záložku Pokec. Místo, velikost, kvalitu předmětů i počet si nastavíš.
+- **Emoji a smajlíci** se ukazují jako obrázky, v řádku pro psaní je výběr smajlíků.
+- **Kopírování** zprávy nebo jména hráče přes pravé tlačítko myši. Okénko se po Ctrl+C (na Macu Cmd+C) samo zavře.
+
+**Vylepšeno**
+
+- **Delší historie:** víc než 300 zpráv v konverzaci, uložených 30 dní, 90 dní nebo napořád. Uložený soubor je komprimovaný.
+- **Přátelé z Battle.netu:** když hrajete oba, jdou zprávy jako šepot na postavu, jinak přes Battle.net. Všechno je v jedné konverzaci.
+- **Nepřečtené zprávy** jsou v seznamu nahoře a konverzace se otevře na první nepřečtené.
+- **Barvy textu** jako ve hře: šepot růžový, Battle.net tyrkysový. Můžeš si je změnit.
+- **Příkazy chatu** (`/w`, `/r`, `/g`, `/p`, `/1`…) fungují i v řádku Pokecu. Šepot napsaný v herním chatu tam může zůstat, pokud chceš.
+- **Když hra zamkne chat pro addony** (třeba na battlegroundu), zprávy počkají a odešlou se potom.
+- **Náhledům zpráv** změníš velikost kolečkem myši.
+- **Kliknutí mimo okno** vrátí klávesnici hře.
+- **Nižší hlavička chatu** s ikonkami pro WoW a Battle.net přátele.
+- **Název:** anglicky se addon jmenuje už jen WhisperPal.
+
+**Opraveno**
+
+- Zprávy z Battle.netu se už neztratí, když hra hned neřekne, od koho jsou.
+- Když označíš hráče druhé frakce nebo klikneš na jeho jméno, už se nic neotevře.
 
 ### 1.25.7 <small>30. 12. 2026</small>
 **Vylepšeno**

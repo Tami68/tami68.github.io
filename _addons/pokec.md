@@ -1,10 +1,10 @@
 ---
-title: WhisperPal (Pokec)
+title: WhisperPal
 slug: pokec
 ref: pokec
 order: 1
 status: released
-version: 1.25.7
+version: 1.26.0
 tagline: Whisper messenger – private and Battle.net whispers as real conversations with full history and message previews.
 logo: /assets/img/pokec-logo.png
 banner: /assets/img/pokec-banner.jpg
@@ -17,20 +17,26 @@ Every person you whisper gets their own conversation with a full history that is
 
 ## Features
 - A conversation list with unread badges, online status and class colors. The online dot goes out when a friend logs off.
-- Full history for every conversation, kept between sessions.
+- Full history for every conversation, kept between sessions: for 30 days, 90 days or forever.
+- Emoji and smileys show as pictures, with a small smiley picker in the input line.
 - Use WhisperPal as a tab in your chat (next to General) or as a floating window you can move anywhere.
 - Shrink the window into a small bubble with an envelope icon and drag it wherever you like.
 - Message previews: a new message shows a short preview next to the bubble. The window does not pop up and interrupt you. When WhisperPal is closed, the preview appears next to the minimap button.
-- Click the preview to open that conversation and answer.
+- Click the preview to open that conversation and answer. Drag the previews anywhere and resize them with the mouse wheel.
+- Loot bubbles: see your loot while the WhisperPal tab is open, as small bubbles with the item tooltip and link. You choose the place, size, item quality and number.
+- Unread conversations are at the top of the list, and a conversation opens at its first unread message.
 - WhisperPal opens in the conversation you used last.
 - Whisper from the player menu, or reply the way you always do, and the conversation opens in WhisperPal.
 - Battle.net whispers, friends, guild members and group members.
+- **Group chats (beta):** private chats for up to 10 players. Everybody in the group needs WhisperPal 1.26.0 or newer. Still being tested, so it may change and have mistakes: feedback is welcome.
 - Link items from your bags or quests the usual way to send them as clickable links.
 - Messages that the game's profanity filter hid can be shown with a click on "Show Message".
 - Right-click a conversation to invite the player to your party, add them as a friend, or pin, mute, hide or delete the chat.
-- The header shows level, class and last known zone, and whether the other player uses WhisperPal too.
+- The header shows level, class and zone when known, and whether the other player uses WhisperPal too.
 - Choose the message sound from short beeps and clicks.
 - Three looks: Classic Blizzard, Simple modern or Messenger.
+- Copy a message or a player's name with a right-click.
+- A short guide for new players, also with `/wp guide`.
 - Settings in Options > AddOns, with help on hover for every option.
 - English and Czech interface.
 
@@ -40,11 +46,12 @@ Use `/wp`, `/whisperpal` or `/pokec`, all work the same.
 - `/wp` - open or close WhisperPal
 - `/wp name` - open a conversation with a player
 - `/wp config` - settings
+- `/wp guide` - short guide
 - `/wp minimap` - show or hide the minimap button
 - `/wp about` - about, feedback and support
 - `/wp help` - all commands
 
-WhisperPal has its own libraries built in (LibStub, CallbackHandler, LibDataBroker, LibDBIcon, LibSharedMedia). There is nothing else to install.
+WhisperPal has its own libraries built in (LibStub, CallbackHandler, LibDataBroker, LibDBIcon, LibSharedMedia, LibDeflate). There is nothing else to install.
 
 ## Feedback
 Found a bug or have an idea? Write a comment here or an e-mail to addon.maker.feedback@gmail.com.
@@ -52,6 +59,37 @@ Found a bug or have an idea? Write a comment here or an e-mail to addon.maker.fe
 **Do you like my work?** [Buy me a Ko-fi](https://ko-fi.com/X8U72CHIDE). Thank you very much!
 
 ## Changelog
+
+### 1.26.0 <small>2 Jan 2027</small>
+**After the update, quit the game completely and start it again** (`/reload` is not enough, there are new files).
+
+Your conversations are kept and converted to the new way of saving at the first logout. Older versions of the addon cannot read the converted history.
+
+**New**
+
+- **Group chats (beta):** private chats for up to 10 players, each with their own text colour. Everybody in the group needs version 1.26.0 or newer. Still being tested, feedback is welcome.
+- **Short guide** for new players, also with `/wp guide`, and **settings sorted into tabs**.
+- **Loot bubbles:** see your loot while the WhisperPal tab is open. You choose the place, size, item quality and number.
+- **Emoji and smileys** show as pictures, with a smiley picker in the input line.
+- **Copy** a message or a player's name with a right-click. The copy box closes by itself after Ctrl+C (Cmd+C on a Mac).
+
+**Improved**
+
+- **Longer history:** more than 300 messages per conversation, kept for 30 days, 90 days or forever. The saved file is compressed.
+- **Battle.net friends:** when you both play, messages go as whispers to their character, otherwise through Battle.net. It is all one conversation.
+- **Unread messages** are at the top of the list, and a conversation opens at the first unread one.
+- **Text colours** as in the game: whispers pink, Battle.net turquoise. You can change them.
+- **Chat commands** (`/w`, `/r`, `/g`, `/p`, `/1`...) work in WhisperPal's line. Whispers typed in the game's chat can stay there if you prefer.
+- **When the game locks addon chat** (e.g. in battlegrounds), your messages wait and are sent afterwards.
+- **Message previews** can be resized with the mouse wheel.
+- **A click outside the window** gives the keyboard back to the game.
+- **Smaller chat header**, with icons for WoW and Battle.net friends.
+- **Name:** in English the addon is now called just WhisperPal.
+
+**Fixed**
+
+- Battle.net messages are no longer lost when the game does not say at once who sent them.
+- Nothing opens any more when you target a player of the other faction or click their name.
 
 ### 1.25.7 <small>30 Dec 2026</small>
 **Improved**
